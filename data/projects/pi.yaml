@@ -1,0 +1,23 @@
+schema_version: 1
+id: pi
+display_name: "Pi"
+aliases: []
+repositories:
+  - provider: github
+    repository_id: 1035029907
+    owner: earendil-works
+    repo: pi
+    role: primary
+primary_category: devtools
+tags:
+  - agent
+  - coding-agent
+discovery_sources:
+  - type: manual
+    url: https://github.com/earendil-works/pi
+    discovered_at: '2026-12-03T03:14:00Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: "轻量可扩展 Agent Harness，monorepo 区分统一模型 API、Agent Loop、工具执行、状态与 TUI/CLI；官方明确不内置进程/文件/网络/凭证权限隔离。"

@@ -1,0 +1,22 @@
+schema_version: 1
+id: ag-ui
+display_name: "AG-UI"
+aliases: []
+repositories:
+  - provider: github
+    repository_id: 979392131
+    owner: ag-ui-protocol
+    repo: ag-ui
+    role: primary
+primary_category: infrastructure
+tags:
+  - agent
+discovery_sources:
+  - type: manual
+    url: https://github.com/ag-ui-protocol/ag-ui
+    discovered_at: '2026-12-03T03:14:00Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: "面向用户应用与 Agent 的双向事件协议；官方 AG-UI 1.0 规范稳定，支持流式消息、工具调用、共享状态及人工交互。"

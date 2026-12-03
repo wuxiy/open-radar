@@ -1,0 +1,23 @@
+schema_version: 1
+id: matt-pocock-skills
+display_name: "Matt Pocock Skills"
+aliases: []
+repositories:
+  - provider: github
+    repository_id: 1148788086
+    owner: mattpocock
+    repo: skills
+    role: primary
+primary_category: devtools
+tags:
+  - coding-agent
+  - automation
+discovery_sources:
+  - type: manual
+    url: https://github.com/mattpocock/skills
+    discovered_at: '2026-12-03T03:14:00Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: "面向 Coding Agent 的可组合工程 Skills，包括需求澄清、术语对齐、实现与代码评审流程，作者主张少量独立可修改规则。"
