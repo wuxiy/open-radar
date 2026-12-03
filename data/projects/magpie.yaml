@@ -1,0 +1,22 @@
+schema_version: 1
+id: magpie
+display_name: "Magpie"
+aliases: []
+repositories:
+  - provider: github
+    repository_id: 1383809012
+    owner: yetone
+    repo: magpie
+    role: primary
+primary_category: infrastructure
+tags:
+  - agent
+discovery_sources:
+  - type: manual
+    url: https://github.com/yetone/magpie
+    discovered_at: '2026-12-03T03:14:00Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: "本地模型订阅/账号汇聚与路由入口，面向多款 Coding Agent 统一配置模型访问并管理额度/回退。官方说明隐私脱敏开关默认关闭。"

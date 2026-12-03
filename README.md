@@ -143,6 +143,8 @@ Reviewed brief: [2026-10-08 to 2026-10-14](./reports/report-weekly-2026-10-14-re
 
 Reviewed brief: [2026-11-12 to 2026-11-18](./reports/report-weekly-2026-11-18-reviewed-2026-11-18.md), audited on 2026-11-18. Eight candidates with source-bound evidence and pending adoption decisions.
 
+Reviewed brief: [2026-11-26 to 2026-12-02](./reports/report-weekly-2026-12-02-reviewed-2026-12-03.md), audited on 2026-12-03. Six candidates with fixed-source evidence and undecided adoption status.
+
 ## Development
 
 Run the offline suite and repository validation:

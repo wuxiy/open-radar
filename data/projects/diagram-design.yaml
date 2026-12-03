@@ -1,0 +1,22 @@
+schema_version: 1
+id: diagram-design
+display_name: "Diagram Design"
+aliases: []
+repositories:
+  - provider: github
+    repository_id: 1212769188
+    owner: cathrynlavery
+    repo: diagram-design
+    role: primary
+primary_category: devtools
+tags:
+  - agent
+discovery_sources:
+  - type: manual
+    url: https://github.com/cathrynlavery/diagram-design
+    discovered_at: '2026-12-03T03:14:00Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: "用于 Coding Agent 的静态图表 Skill，生成可自包含的 HTML+SVG 图表，官方 README 说明 54 类图表及配色/品牌适配。"
