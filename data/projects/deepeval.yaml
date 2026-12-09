@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "deepeval",
+  "display_name": "DeepEval",
+  "aliases": [],
+  "repositories": [
+    {
+      "provider": "github",
+      "repository_id": 676829188,
+      "owner": "confident-ai",
+      "repo": "deepeval",
+      "role": "primary"
+    }
+  ],
+  "primary_category": "ai",
+  "tags": [
+    "testing",
+    "agent"
+  ],
+  "discovery_sources": [
+    {
+      "type": "manual",
+      "url": "https://github.com/confident-ai/deepeval",
+      "discovered_at": "2026-12-09T15:14:32Z"
+    }
+  ],
+  "research_stage": "researching",
+  "decision": "undecided",
+  "tracking": "weekly",
+  "personal_notes": "用户指定：research / P1；FullScopeTest LLM 评估体系。",
+  "summary": "README 描述 LLM 应用、Agent 轨迹和检索相关评估。",
+  "why_interesting": [
+    "FullScopeTest LLM 评估体系"
+  ],
+  "use_cases": [
+    "研究 Golden Dataset、评估回归和裁判偏差；医疗结论须人工复核。"
+  ]
+}

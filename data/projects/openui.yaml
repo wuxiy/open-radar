@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "openui",
+  "display_name": "OpenUI",
+  "aliases": [],
+  "repositories": [
+    {
+      "provider": "github",
+      "repository_id": 897268988,
+      "owner": "thesysdev",
+      "repo": "openui",
+      "role": "primary"
+    }
+  ],
+  "primary_category": "devtools",
+  "tags": [
+    "agent"
+  ],
+  "discovery_sources": [
+    {
+      "type": "manual",
+      "url": "https://github.com/thesysdev/openui",
+      "discovered_at": "2026-12-09T15:14:32Z"
+    }
+  ],
+  "research_stage": "researching",
+  "decision": "undecided",
+  "tracking": "weekly",
+  "personal_notes": "用户指定：research / P1；Generative UI 与 AG-UI 协议协同。",
+  "summary": "README 描述流式 UI 语言、组件约束与 AG-UI 相关集成。",
+  "why_interesting": [
+    "Generative UI 与 AG-UI 协议协同"
+  ],
+  "use_cases": [
+    "验证事件传输与 UI 表达的协同及组件、操作白名单。"
+  ]
+}

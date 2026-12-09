@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "orca",
+  "display_name": "Orca",
+  "aliases": [],
+  "repositories": [
+    {
+      "provider": "github",
+      "repository_id": 1183888342,
+      "owner": "stablyai",
+      "repo": "orca",
+      "role": "primary"
+    }
+  ],
+  "primary_category": "devtools",
+  "tags": [
+    "agent",
+    "coding-agent"
+  ],
+  "discovery_sources": [
+    {
+      "type": "manual",
+      "url": "https://github.com/stablyai/orca",
+      "discovered_at": "2026-12-09T15:14:32Z"
+    }
+  ],
+  "research_stage": "researching",
+  "decision": "undecided",
+  "tracking": "weekly",
+  "personal_notes": "用户指定：research / P0；Multica Agent 编排与工作空间隔离。",
+  "summary": "README 描述多 Agent 编排、工作空间、远程运行和人工审查。",
+  "why_interesting": [
+    "Multica Agent 编排与工作空间隔离"
+  ],
+  "use_cases": [
+    "对比 Multica 的会话、worktree、远程执行和审查；验证隔离与认证。"
+  ]
+}
