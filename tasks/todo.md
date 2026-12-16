@@ -378,3 +378,12 @@
 发布结果：页面提交 `1253ae91a80083ef13b4d704736ff1feb3aea9c5` 已推送至 origin/main，远端 SHA 校验一致。该提交的 [validate](https://github.com/wuxiy/open-radar/actions/runs/39784338703) 和 [Deploy public catalog](https://github.com/wuxiy/open-radar/actions/runs/39784338710) 均为 completed / success。
 
 线上核验：[公开页面](https://wuxiy.github.io/open-radar/) 的 index.html 与 404.html 均与已验证产物逐字节一致；SHA-256 分别为 `94e8244a14a50d738603a3c74c29e001d70c1707d705f3e3ce06c4b2e708e192` 和 `99edee5a7a28e1b9f92cfe6d6945c6db4444112a17a8134fbfaaa77c4fb3d1f9`。已使用隔离 Chrome 实测线上 13 个项目、搜索/清空、390px 菜单/Escape 与 1440px 桌面布局，无横向溢出或控制台异常，线上截图已检查。
+
+## W51 周报收录提案（2026-12-16）
+
+- [x] 从最新主分支建立独立分支，核对 12 月 10 日至 16 日的四项选择及官方来源。
+- [x] 按现有分类新增项目、研究证据、周报及快照，区分研究建议和采用决定。
+- [x] 运行测试和仓库校验，核对摘要、链接、公开目录及变更范围。
+- [x] 将提交范围限定为本期项目、证据、报告、README 和任务记录，采用独立 PR 人工合并流程。
+
+复盘：4 个项目与 20 条证据通过校验，原账本前缀保持一致。独立重算了正文和输入摘要，核对了公开预览的 25 个项目及四个新仓库链接。共运行 154 项测试，153 项通过，1 项外部 API 测试跳过。两个周榜的数字按来源分别保留，未用于打分或回填观测。Archify 保留试用建议，所有项目均待人工决策。

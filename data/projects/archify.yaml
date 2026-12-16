@@ -1,0 +1,22 @@
+schema_version: 1
+id: archify
+display_name: Archify
+aliases: []
+repositories:
+- provider: github
+  repository_id: 1211139949
+  owner: tt-a1i
+  repo: archify
+  role: primary
+primary_category: devtools
+tags:
+- agent
+discovery_sources:
+- type: manual
+  url: https://github.com/tt-a1i/archify
+  discovered_at: '2026-12-16T15:31:43Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: 将代码、方案和变更说明转成交互式架构图、单页说明或演示内容的 Agent Skill。

@@ -1,0 +1,22 @@
+schema_version: 1
+id: ponytail
+display_name: Ponytail
+aliases: []
+repositories:
+- provider: github
+  repository_id: 1266797999
+  owner: DietrichGebert
+  repo: ponytail
+  role: primary
+primary_category: devtools
+tags:
+- coding-agent
+discovery_sources:
+- type: manual
+  url: https://github.com/DietrichGebert/ponytail
+  discovered_at: '2026-12-16T15:31:43Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: 引导编码 Agent 优先复用已有实现与标准库，减少多余依赖和抽象，同时保留必要校验与错误处理。

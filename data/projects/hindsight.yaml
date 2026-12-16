@@ -1,0 +1,23 @@
+schema_version: 1
+id: hindsight
+display_name: Hindsight
+aliases: []
+repositories:
+- provider: github
+  repository_id: 1086419061
+  owner: hindsightai
+  repo: hindsight
+  role: primary
+primary_category: ai
+tags:
+- agent
+- search
+discovery_sources:
+- type: manual
+  url: https://github.com/hindsightai/hindsight
+  discovered_at: '2026-12-16T15:31:43Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: 通过 retain、recall、reflect 保存、检索并综合记忆，可按用户或项目划分记忆库。
