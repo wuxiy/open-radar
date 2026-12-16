@@ -143,6 +143,8 @@ Reviewed brief: [2026-10-08 to 2026-10-14](./reports/report-weekly-2026-10-14-re
 
 Reviewed brief: [2026-11-12 to 2026-11-18](./reports/report-weekly-2026-11-18-reviewed-2026-11-18.md), audited on 2026-11-18. Eight candidates with source-bound evidence and pending adoption decisions.
 
+[2026-W51 · December 10–16](./reports/report-weekly-2026-12-16-reviewed-2026-12-16.md) covers four candidates for agent context, long-term memory, architecture diagrams and simpler code. It compares two third-party growth snapshots and links to upstream licenses, releases and commits.
+
 ## Development
 
 Run the offline suite and repository validation:

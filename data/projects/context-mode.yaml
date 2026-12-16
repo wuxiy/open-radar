@@ -1,0 +1,24 @@
+schema_version: 1
+id: context-mode
+display_name: Context Mode
+aliases: []
+repositories:
+- provider: github
+  repository_id: 1164477708
+  owner: mksglu
+  repo: context-mode
+  role: primary
+primary_category: ai
+tags:
+- agent
+- coding-agent
+- search
+discovery_sources:
+- type: manual
+  url: https://github.com/mksglu/context-mode
+  discovered_at: '2026-12-16T15:31:43Z'
+research_stage: researching
+decision: undecided
+tracking: weekly
+personal_notes: ''
+summary: 本地插件将工具输出分块写入 SQLite FTS5 索引，按需向编码 Agent 返回相关片段。
