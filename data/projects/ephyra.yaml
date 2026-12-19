@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "ephyra",
+  "display_name": "Ephyra",
+  "aliases": [],
+  "repositories": [
+    {
+      "provider": "github",
+      "repository_id": 1422246121,
+      "owner": "datadog-labs",
+      "repo": "ephyra",
+      "role": "primary"
+    }
+  ],
+  "primary_category": "devtools",
+  "tags": [
+    "agent",
+    "testing"
+  ],
+  "discovery_sources": [
+    {
+      "type": "manual",
+      "url": "https://github.com/datadog-labs/ephyra",
+      "discovered_at": "2026-12-09T15:14:32Z"
+    }
+  ],
+  "research_stage": "researching",
+  "decision": "undecided",
+  "tracking": "weekly",
+  "personal_notes": "用户指定：research / P0；Agent 属性测试与覆盖率反馈闭环。",
+  "summary": "研究项目自述通过覆盖率引导 Agent 改写属性测试生成器。",
+  "why_interesting": [
+    "Agent 属性测试与覆盖率反馈闭环"
+  ],
+  "use_cases": [
+    "评估业务不变量、生成器优化和缺陷复现；对照无反馈基线，核算成本。"
+  ]
+}

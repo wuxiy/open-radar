@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "langfuse",
+  "display_name": "Langfuse",
+  "aliases": [],
+  "repositories": [
+    {
+      "provider": "github",
+      "repository_id": 642497346,
+      "owner": "langfuse",
+      "repo": "langfuse",
+      "role": "primary"
+    }
+  ],
+  "primary_category": "observability",
+  "tags": [
+    "agent"
+  ],
+  "discovery_sources": [
+    {
+      "type": "manual",
+      "url": "https://github.com/langfuse/langfuse",
+      "discovered_at": "2026-12-09T15:14:32Z"
+    }
+  ],
+  "research_stage": "researching",
+  "decision": "undecided",
+  "tracking": "weekly",
+  "personal_notes": "用户指定：adopt-candidate / P1；OpenScope AI 专项可观测性。",
+  "summary": "README 描述 Agent 可观测性、评估和自托管。",
+  "why_interesting": [
+    "OpenScope AI 专项可观测性"
+  ],
+  "use_cases": [
+    "在测试环境验证 OpenTelemetry 关联、资源成本、功能授权及脱敏。"
+  ]
+}

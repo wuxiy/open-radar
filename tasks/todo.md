@@ -378,3 +378,12 @@
 发布结果：页面提交 `1253ae91a80083ef13b4d704736ff1feb3aea9c5` 已推送至 origin/main，远端 SHA 校验一致。该提交的 [validate](https://github.com/wuxiy/open-radar/actions/runs/39784338703) 和 [Deploy public catalog](https://github.com/wuxiy/open-radar/actions/runs/39784338710) 均为 completed / success。
 
 线上核验：[公开页面](https://wuxiy.github.io/open-radar/) 的 index.html 与 404.html 均与已验证产物逐字节一致；SHA-256 分别为 `94e8244a14a50d738603a3c74c29e001d70c1707d705f3e3ce06c4b2e708e192` 和 `99edee5a7a28e1b9f92cfe6d6945c6db4444112a17a8134fbfaaa77c4fb3d1f9`。已使用隔离 Chrome 实测线上 13 个项目、搜索/清空、390px 菜单/Escape 与 1440px 桌面布局，无横向溢出或控制台异常，线上截图已检查。
+
+
+## W50 周报整合（2026-12-09）
+
+- [x] 核对仓库 Schema、分类、历史报告及人工审核边界。
+- [x] 核对六个官方仓库、Release、提交与许可，记录研究理由及风险。
+- [x] 执行仓库测试与数据校验，准备待审 PR。
+
+验证：离线测试共运行 153 项，其中 1 项外部 API 测试跳过，仓库 validate 通过。GitHub 访问使用连接器；本机 Git 凭据不可用，未运行上游程序。PR 合并和生产采用仍需人工决定。
